@@ -14,6 +14,8 @@ This project builds a reproducible Python data workflow for the UCI Wine Quality
 - `data_workflow.ipynb`: executable notebook workflow
 - `winequality-red.csv`: dataset used by the notebook
 - `module_summary.pdf`: written report with citations
+- `module_summary.docx`: APA-template source version of the written report
+- `apa-7-template-word-doc.docx`: Word template used for the summary format
 - `requirements.txt`: Python environment exported with `pip freeze`
 
 ## How to Run

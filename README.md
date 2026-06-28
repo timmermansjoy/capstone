@@ -2,6 +2,8 @@
 
 This project builds a reproducible Python data workflow for the UCI Wine Quality red wine dataset. The notebook loads the local CSV, cleans and transforms the data, runs exploratory analysis, creates three visualizations, and summarizes the main findings for future AI work.
 
+GitHub repository: https://github.com/timmermansjoy/capstone
+
 ## Dataset
 
 - Name: Wine Quality - red wine samples
